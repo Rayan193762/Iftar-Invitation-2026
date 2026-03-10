@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iftar Invitation</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #f8f9fa, #ffe0ac);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+
+    h1 {
+      color: #d63384;
+      margin-bottom: 20px;
+    }
+
+    input[type="text"] {
+      padding: 10px;
+      font-size: 16px;
+      border: 2px solid #0d6efd;
+      border-radius: 5px;
+      width: 250px;
+      margin-bottom: 15px;
+    }
+
+    button {
+      padding: 10px 25px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      background-color: #0d6efd;
+      color: white;
+      cursor: pointer;
+      margin-bottom: 20px;
+    }
+
+    button:hover {
+      background-color: #0b5ed7;
+    }
+
+    p {
+      font-size: 20px;
+      color: #212529;
+      font-weight: bold;
+    }
+
+    .card {
+      background-color: white;
+      padding: 40px 30px;
+      border-radius: 15px;
+      box-shadow: 0px 10px 20px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Iftar Party Invitation</h1>
+    <input type="text" id="nameInput" placeholder="Enter your name here">
+    <br>
+    <button onclick="showInvitation()">Get Invitation</button>
+    <p id="invitationMessage"></p>
+  </div>
+
+  <script>
+    function showInvitation() {
+      const name = document.getElementById("nameInput").value.trim();
+      if(name === "") {
+        alert("Please enter your name!");
+        return;
+      }
+      const message = `${name} is invited to the Iftar Party on 12th of March 2026 at The Educators Samundri! 🎉`;
+      document.getElementById("invitationMessage").textContent = message;
+    }
+  </script>
+
+</body>
+</html>
